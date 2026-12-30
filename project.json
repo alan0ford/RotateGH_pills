@@ -1,0 +1,627 @@
+{
+ "pills": 1,
+ "name": "RotateGH_pills",
+ "id": "604218374",
+ "faces": [
+  {
+   "aod": false,
+   "elements": [
+    {
+     "x": -118,
+     "y": 118,
+     "type": "hand",
+     "data": "minute",
+     "image": "images/ghiera_minuti.png",
+     "pivot": [142, 142],
+     "turn_value": 60,
+     "turn_angle": 360,
+     "bin": {
+      "param": 1000
+     }
+    },
+    {
+     "x": 96,
+     "y": 229,
+     "type": "image",
+     "image": "images/copri_minuti.png"
+    },
+    {
+     "x": -164,
+     "y": 70,
+     "type": "hand",
+     "data": "second",
+     "image": "images/ghiera_secondi.png",
+     "pivot": [190, 190],
+     "turn_value": 60,
+     "turn_angle": 360,
+     "bin": {
+      "param": 1000
+     }
+    },
+    {
+     "x": 0,
+     "y": 0,
+     "type": "image",
+     "image": "images/sfumatura.png"
+    },
+    {
+     "x": 96,
+     "y": 229,
+     "type": "image",
+     "image": "images/finestra.png"
+    },
+    {
+     "x": 46,
+     "y": 230,
+     "type": "number",
+     "data": "hour",
+     "digits": 2,
+     "align": "center",
+     "zeros": true,
+     "spacing": 0,
+     "images": "images/ore/"
+    },
+    {
+     "x": 136,
+     "y": 240,
+     "type": "number",
+     "data": "minute",
+     "digits": 2,
+     "align": "center",
+     "zeros": true,
+     "spacing": 0,
+     "images": "images/minuti/"
+    },
+    {
+     "x": 70,
+     "y": 298,
+     "type": "number",
+     "data": "day",
+     "digits": 2,
+     "align": "center",
+     "zeros": true,
+     "spacing": 0,
+     "images": "images/numero/"
+    },
+    {
+     "x": 29,
+     "y": 184,
+     "type": "image_list",
+     "data": "bluetooth",
+     "thresholds": [0, 1],
+     "images": "images/bt/"
+    },
+    {
+     "x": 2,
+     "y": 310,
+     "type": "number",
+     "data": "battery",
+     "digits": 3,
+     "align": "center",
+     "zeros": false,
+     "band_font": {
+      "font": "misans",
+      "color": "#f0f0f0",
+      "before": "",
+      "after": " %",
+      "arc": {
+       "radius": 80,
+       "angle": 180,
+       "span": 180,
+       "reversed": true
+      }
+     }
+    },
+    {
+     "x": 0,
+     "y": 0,
+     "type": "image_list",
+     "data": "day_phase",
+     "thresholds": [0, 1, 2, 3, 4, 5, 6, 7, 8],
+     "images": "images/sole/"
+    },
+    {
+     "x": 0,
+     "y": 0,
+     "type": "image",
+     "image": "images/arcosole.png"
+    },
+    {
+     "x": 0,
+     "y": 0,
+     "type": "number",
+     "data": "sunrise_hour",
+     "digits": 2,
+     "align": "center",
+     "zeros": true,
+     "band_font": {
+      "font": "misans",
+      "color": "#e6e6e6",
+      "before": "",
+      "after": ":",
+      "arc": {
+       "radius": 82,
+       "angle": -40,
+       "span": 180,
+       "reversed": false
+      }
+     }
+    },
+    {
+     "x": 0,
+     "y": 0,
+     "type": "number",
+     "data": "sunrise_minute",
+     "digits": 2,
+     "align": "center",
+     "zeros": true,
+     "band_font": {
+      "font": "misans",
+      "color": "#e6e6e6",
+      "before": "",
+      "after": "",
+      "arc": {
+       "radius": 82,
+       "angle": -24,
+       "span": 180,
+       "reversed": false
+      }
+     }
+    },
+    {
+     "x": 0,
+     "y": 0,
+     "type": "number",
+     "data": "sunset_minute",
+     "digits": 2,
+     "align": "center",
+     "zeros": true,
+     "band_font": {
+      "font": "misans",
+      "color": "#e6e6e6",
+      "before": "",
+      "after": "",
+      "arc": {
+       "radius": 82,
+       "angle": 87,
+       "span": 180,
+       "reversed": false
+      }
+     }
+    },
+    {
+     "x": 0,
+     "y": 0,
+     "type": "number",
+     "data": "sunset_hour",
+     "digits": 2,
+     "align": "center",
+     "zeros": true,
+     "band_font": {
+      "font": "misans",
+      "color": "#e6e6e6",
+      "before": "",
+      "after": ":",
+      "arc": {
+       "radius": 82,
+       "angle": 71,
+       "span": 180,
+       "reversed": false
+      }
+     }
+    },
+    {
+     "x": 70,
+     "y": 40,
+     "type": "image_list",
+     "data": "day_phase",
+     "thresholds": [0, 1, 2, 3, 4, 5, 6, 7, 8],
+     "images": "images/astro/"
+    },
+    {
+     "x": 70,
+     "y": 40,
+     "type": "image_list",
+     "data": "weather",
+     "thresholds": [0, 1, 2, 3, 4, 5, 6, 7, 8, 9, 10, 13, 14, 15, 18, 19, 20, 29, 53, 99],
+     "images": "images/meteo/"
+    },
+    {
+     "x": 121,
+     "y": 52,
+     "type": "number",
+     "data": "temperature",
+     "digits": 3,
+     "align": "left",
+     "zeros": false,
+     "images": "images/temperatura/",
+     "unit": "images/gradi.png"
+    },
+    {
+     "x": 149,
+     "y": 103,
+     "type": "image_list",
+     "data": "vitality",
+     "thresholds": [0, 1, 2, 3, 4, 5, 6, 7, 8, 9, 10, 11, 12, 13, 14, 15, 16, 17, 18, 19, 20],
+     "images": "images/arco_alto/"
+    },
+    {
+     "x": 136,
+     "y": 86,
+     "type": "image",
+     "image": "images/ic_vitalita_dritta.png"
+    },
+    {
+     "x": 199,
+     "y": 135,
+     "type": "number",
+     "data": "vitality",
+     "digits": 2,
+     "align": "left",
+     "zeros": false,
+     "spacing": -1,
+     "images": "images/cifre_arco/",
+     "angle": 46
+    },
+    {
+     "x": 0,
+     "y": 339,
+     "type": "slot",
+     "slot": 0
+    },
+    {
+     "x": 110,
+     "y": 459,
+     "type": "image",
+     "image": "images/ic_sveglia_dritta.png"
+    },
+    {
+     "x": 147,
+     "y": 458,
+     "type": "number",
+     "data": "alarm_hour",
+     "digits": 2,
+     "align": "center",
+     "zeros": true,
+     "band_font": {
+      "font": "misans",
+      "color": "#dcdcdc",
+      "before": "",
+      "after": ":"
+     }
+    },
+    {
+     "x": 160,
+     "y": 458,
+     "type": "number",
+     "data": "alarm_minute",
+     "digits": 2,
+     "align": "left",
+     "zeros": true,
+     "band_font": {
+      "font": "misans",
+      "color": "#dcdcdc",
+      "before": "",
+      "after": ""
+     }
+    },
+    {
+     "x": 189,
+     "y": 398,
+     "type": "image",
+     "image": "images/ic_battito_dritta.png"
+    },
+    {
+     "x": 206,
+     "y": 423,
+     "type": "number",
+     "data": "heart_rate",
+     "digits": 3,
+     "align": "right",
+     "zeros": false,
+     "images": "images/temperatura/"
+    },
+    {
+     "x": 0,
+     "y": 250,
+     "type": "slot",
+     "slot": 1
+    },
+    {
+     "x": 15,
+     "y": 232,
+     "type": "jump",
+     "image": "images/J02.png",
+     "code": "010c8f02",
+     "name": "alarm"
+    },
+    {
+     "x": 105,
+     "y": 232,
+     "type": "jump",
+     "image": "images/J02.png",
+     "code": "010c6f02",
+     "name": "countdown"
+    },
+    {
+     "x": 15,
+     "y": 291,
+     "type": "jump",
+     "image": "images/J02.png",
+     "code": "010c5f04",
+     "name": "calendar"
+    },
+    {
+     "x": 77,
+     "y": 33,
+     "type": "jump",
+     "image": "images/J02.png",
+     "code": "030b1f02",
+     "name": "weatherCondition"
+    },
+    {
+     "x": 148,
+     "y": 423,
+     "type": "jump",
+     "image": "images/J02.png",
+     "code": "03065f00",
+     "name": "heartRate"
+    },
+    {
+     "x": 15,
+     "y": 172,
+     "type": "jump",
+     "image": "images/J02.png",
+     "code": "010ccf03",
+     "name": "To-do"
+    },
+    {
+     "x": 133,
+     "y": 92,
+     "type": "jump",
+     "image": "images/J02.png",
+     "code": "010c6f03",
+     "name": "Viliaty"
+    }
+   ],
+   "preview": "images/preview_1.png",
+   "slots": [
+    {
+     "choices": [
+      {
+       "label": {
+        "en": "Step",
+        "it": "Passi"
+       },
+       "app": 4407,
+       "elements": [
+        {
+         "x": 86,
+         "y": 443,
+         "type": "number",
+         "data": "steps",
+         "digits": 5,
+         "align": "right",
+         "zeros": false,
+         "spacing": -1,
+         "images": "images/cifre_arco/",
+         "angle": -16
+        },
+        {
+         "x": 190,
+         "y": 342,
+         "type": "image",
+         "image": "images/ic_passi_dritta.png"
+        },
+        {
+         "x": 94,
+         "y": 359,
+         "type": "image_list",
+         "data": "steps_pct",
+         "thresholds": [0, 5, 10, 15, 20, 25, 30, 35, 40, 45, 50, 55, 60, 65, 70, 75, 80, 85, 90, 95, 100],
+         "images": "images/arco_basso/"
+        }
+       ],
+       "preview": "images/slot_1A1.png",
+       "frame": "images/slot_1A_frame.png",
+       "touch": [212, 118]
+      },
+      {
+       "label": {
+        "en": "Calories",
+        "it": "Calorie"
+       },
+       "app": 4407,
+       "elements": [
+        {
+         "x": 94,
+         "y": 359,
+         "type": "image_list",
+         "data": "calories_pct",
+         "thresholds": [0, 5, 10, 15, 20, 25, 30, 35, 40, 45, 50, 55, 60, 65, 70, 75, 80, 85, 90, 95, 100],
+         "images": "images/arco_basso/"
+        },
+        {
+         "x": 190,
+         "y": 342,
+         "type": "image",
+         "image": "images/ic_calorie_dritta.png"
+        },
+        {
+         "x": 86,
+         "y": 443,
+         "type": "number",
+         "data": "calories",
+         "digits": 4,
+         "align": "right",
+         "zeros": false,
+         "spacing": -1,
+         "images": "images/cifre_arco/",
+         "angle": -16
+        }
+       ],
+       "preview": "images/slot_1A2.png",
+       "frame": "images/slot_1A_frame.png",
+       "touch": [212, 118]
+      },
+      {
+       "label": {
+        "en": "Activity",
+        "it": "Attività"
+       },
+       "app": 4407,
+       "elements": [
+        {
+         "x": 86,
+         "y": 443,
+         "type": "number",
+         "data": "active_minutes",
+         "digits": 3,
+         "align": "right",
+         "zeros": false,
+         "spacing": -1,
+         "images": "images/cifre_arco/",
+         "angle": -16
+        },
+        {
+         "x": 190,
+         "y": 342,
+         "type": "image",
+         "image": "images/ic_attivita_dritta.png"
+        },
+        {
+         "x": 94,
+         "y": 359,
+         "type": "image_list",
+         "data": "active_pct",
+         "thresholds": [0, 5, 10, 15, 20, 25, 30, 35, 40, 45, 50, 55, 60, 65, 70, 75, 80, 85, 90, 95, 100],
+         "images": "images/arco_basso/"
+        }
+       ],
+       "preview": "images/slot_1A3.png",
+       "frame": "images/slot_1A_frame.png",
+       "touch": [212, 118]
+      }
+     ]
+    },
+    {
+     "choices": [
+      {
+       "label": {
+        "en": "Italian",
+        "it": "Italiano"
+       },
+       "app": 4,
+       "elements": [
+        {
+         "x": 0,
+         "y": 298,
+         "type": "image_list",
+         "data": "weekday",
+         "thresholds": [0, 1, 2, 3, 4, 5, 6],
+         "images": "images/giorni/"
+        }
+       ],
+       "preview": "images/slot_1B1.png",
+       "frame": "images/slot_1B_frame.png"
+      },
+      {
+       "label": {
+        "en": "English",
+        "it": "Inglese"
+       },
+       "app": 4,
+       "elements": [
+        {
+         "x": 0,
+         "y": 298,
+         "type": "image_list",
+         "data": "weekday",
+         "thresholds": [0, 1, 2, 3, 4, 5, 6],
+         "images": "images/giorni_en/"
+        }
+       ],
+       "preview": "images/slot_1B2.png",
+       "frame": "images/slot_1B_frame.png"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "aod": true,
+   "elements": [
+    {
+     "x": 46,
+     "y": 230,
+     "type": "number",
+     "data": "hour",
+     "digits": 2,
+     "align": "center",
+     "zeros": true,
+     "spacing": 0,
+     "images": "images/ore/"
+    },
+    {
+     "x": 136,
+     "y": 240,
+     "type": "number",
+     "data": "minute",
+     "digits": 2,
+     "align": "center",
+     "zeros": true,
+     "spacing": 0,
+     "images": "images/minuti/"
+    },
+    {
+     "x": 70,
+     "y": 298,
+     "type": "number",
+     "data": "day",
+     "digits": 2,
+     "align": "center",
+     "zeros": true,
+     "spacing": 0,
+     "images": "images/numero/"
+    },
+    {
+     "x": 0,
+     "y": 250,
+     "type": "slot",
+     "slot": 0
+    }
+   ],
+   "slots": [
+    {
+     "follows": 1,
+     "choices": [
+      {
+       "elements": [
+        {
+         "x": 0,
+         "y": 298,
+         "type": "image_list",
+         "data": "weekday",
+         "thresholds": [0, 1, 2, 3, 4, 5, 6],
+         "images": "images/giorni/"
+        }
+       ]
+      },
+      {
+       "elements": [
+        {
+         "x": 0,
+         "y": 298,
+         "type": "image_list",
+         "data": "weekday",
+         "thresholds": [0, 1, 2, 3, 4, 5, 6],
+         "images": "images/giorni_en/"
+        }
+       ]
+      }
+     ]
+    }
+   ]
+  }
+ ]
+}
