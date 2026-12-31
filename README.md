@@ -37,7 +37,16 @@ A complication is a part of the face whose content you pick on the band.
 
 > **English weekday:** the face is installed with the Italian one
 > (LUN, MAR, MER...). Choose *English* in the settings to get MON, TUE, WED...
-> The always-on display follows your choice.
+>
+> **Always-on display:** on the Band 11 it follows your choice. On the Band 10
+> it keeps the Italian weekday even when you choose English: this seems to be
+> a limit of the software of that band, not a setting you missed.
+>
+> To have English there too, or any other language, change the pictures and
+> compile the face again with
+> [Pills Maker](https://github.com/alan0ford/pills-maker): replace the seven
+> files in `images/giorni` (`0.png` = Sunday ... `6.png` = Saturday, 52×30
+> pixels) with those in `images/giorni_en`, or with your own.
 
 The lower arc shows how close you are to your daily goal; the number next to
 it is the actual value.
