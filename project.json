@@ -361,7 +361,7 @@
     },
     {
      "x": 148,
-     "y": 423,
+     "y": 399,
      "type": "jump",
      "image": "images/J02.png",
      "code": "03065f00",
@@ -382,6 +382,38 @@
      "image": "images/J02.png",
      "code": "010c6f03",
      "name": "Viliaty"
+    },
+    {
+     "x": 84,
+     "y": 422,
+     "type": "jump",
+     "image": "images/J02.png",
+     "code": "03023f01",
+     "name": "step"
+    },
+    {
+     "x": 147,
+     "y": 342,
+     "type": "jump",
+     "image": "images/J02.png",
+     "code": "03023f01",
+     "name": "step"
+    },
+    {
+     "x": 20,
+     "y": 421,
+     "type": "jump",
+     "image": "images/J02.png",
+     "code": "03023f01",
+     "name": "step"
+    },
+    {
+     "x": 84,
+     "y": 364,
+     "type": "jump",
+     "image": "images/J02.png",
+     "code": "03023f01",
+     "name": "step"
     }
    ],
    "preview": "images/preview_1.png",
@@ -393,7 +425,7 @@
         "en": "Step",
         "it": "Passi"
        },
-       "app": 4407,
+       "app": 4,
        "elements": [
         {
          "x": 86,
@@ -423,15 +455,14 @@
         }
        ],
        "preview": "images/slot_1A1.png",
-       "frame": "images/slot_1A_frame.png",
-       "touch": [212, 118]
+       "frame": "images/slot_1A_frame.png"
       },
       {
        "label": {
         "en": "Calories",
         "it": "Calorie"
        },
-       "app": 4407,
+       "app": 4,
        "elements": [
         {
          "x": 94,
@@ -461,15 +492,14 @@
         }
        ],
        "preview": "images/slot_1A2.png",
-       "frame": "images/slot_1A_frame.png",
-       "touch": [212, 118]
+       "frame": "images/slot_1A_frame.png"
       },
       {
        "label": {
         "en": "Activity",
         "it": "Attività"
        },
-       "app": 4407,
+       "app": 4,
        "elements": [
         {
          "x": 86,
@@ -499,8 +529,7 @@
         }
        ],
        "preview": "images/slot_1A3.png",
-       "frame": "images/slot_1A_frame.png",
-       "touch": [212, 118]
+       "frame": "images/slot_1A_frame.png"
       }
      ]
     },

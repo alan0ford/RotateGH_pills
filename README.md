@@ -5,9 +5,9 @@ printed on two rings that turn, like the dials of an old instrument: the
 seconds ring clicks forward once a second.
 
 <p align="center">
-  <img src="docs/images/face-and-aod.png" width="440" alt="The watch face and its always-on display">
+  <img src="docs/images/face-and-aod.png" width="640" alt="The watch face by day and by night, and its always-on display">
 </p>
-<p align="center"><em>The face and its always-on display.</em></p>
+<p align="center"><em>By day, by night, and the always-on display.</em></p>
 
 **Download:** the ready-to-install `.bin` is in [Releases](../../releases).
 
@@ -15,7 +15,8 @@ seconds ring clicks forward once a second.
 
 - hours, minutes and seconds (24-hour clock)
 - weekday and day of the month, **in English or Italian**
-- weather and temperature (°C)
+- weather and temperature (°C), with an orange sun by day and a yellow moon at
+  night
 - sunrise and sunset, with an arc that follows the part of the day
 - vitality points earned today (upper arc, full at 20)
 - steps, calories or active minutes: you choose (lower arc)
@@ -69,8 +70,11 @@ Tap these parts of the face to open an app of the band:
 | 4 | hours | Alarm |
 | 5 | minutes | Countdown |
 | 6 | date | Calendar |
-| 7 | lower arc | Activity |
-| 8 | heart rate number | Heart rate |
+| 7 | lower arc, its icon or its number | Steps |
+| 8 | heart and heart rate number | Heart rate |
+
+Number 7 is four areas that open the same app: they follow the curve of the
+arc. It opens Steps also when the arc shows calories or active minutes.
 
 <br clear="both">
 
